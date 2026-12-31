@@ -1,5 +1,5 @@
 #!/bin/bash
-# Wendy Lam, wl497, 11/7/2026
+# Wendy Lam, 11/7/2026
 #Description: A photosort tool that organizes photos based on their filename and groups them into different directories based on year and month
 
 # ---- Patterns ----
